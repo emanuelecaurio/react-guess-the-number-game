@@ -1,3 +1,32 @@
+ <details> 
+ <summary>🧾 Changelog</summary>
+
+## 🚀 [1.0.0] - 2025-10-27
+### 🆕 Added
+- Implemented "Guess the Number" game in React.
+- Added interactive animations and 3D motion background (`Motion3DWrapper`).
+- Implemented hint system after 3 failed attempts.
+- Introduced best score feature (tracks lowest number of guesses).
+- Added input validation and keyboard “Enter” support.
+- Complete test suite for major features.
+
+### 🧪 Tests
+- Added integration tests for Guess button and hint behavior.
+- Implemented TDD-driven feature for delayed hint after 3 attempts.
+- Validated best score updates correctly after each round.
+
+### Notes
+- Initial stable release.
+- Ready for manual QA and open-source publication on GitHub.
+
+</details>
+
+---
+
+# Guess the Number Game
+### [🖥️ Live Demo](https://react-guess-the-number-game.surge.sh)
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

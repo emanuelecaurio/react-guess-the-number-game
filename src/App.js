@@ -1,25 +1,18 @@
-import logo from './logo.svg';
 import './App.css';
+import GuessNumberGame from "./GuessNumberGame";
+import Motion3DWrapper from "./Motion3DWrapper";
+import packageJson from '../package.json';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+
+    return (
+        <div>
+            <Motion3DWrapper>
+                <GuessNumberGame/>
+                <div className={"version"}>Version {packageJson.version}</div>
+            </Motion3DWrapper>
+        </div>
+    )
 }
 
 export default App;
