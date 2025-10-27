@@ -97,3 +97,45 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## 🤝 Contributing
+
+We welcome contributions! If you'd like to help improve the **Guess the Number Game**, follow these steps:
+
+1. **Fork the repository**  
+   Click the "Fork" button at the top-right of this repository to create your own copy.
+
+
+2. **Clone your fork**
+```bash
+git clone https://github.com/<your-username>/guess-the-number.git
+cd guess-the-number
+```
+3. **Install dependencies**
+```bash
+npm install
+```
+4. **Create a new branch**
+```bash
+git checkout -b feature/your-feature-name
+```
+5. **Make your changes**
+- Follow the existing code style 
+- Update or add tests if relevant
+6. **Test your changes**
+```bash
+npm test
+```
+7. **Commit your changes**
+```bash
+   git add .
+   git commit -m "Add your message here"
+```
+8. **Push your branch**
+```bash
+   git push origin feature/your-feature-name
+```
+9. **Create a Pull Request**
+- Go to your fork on GitHub 
+- Click "Compare & Pull Request"
+- Describe your changes and submit
