@@ -108,8 +108,8 @@ We welcome contributions! If you'd like to help improve the **Guess the Number G
 
 2. **Clone your fork**
 ```bash
-git clone https://github.com/<your-username>/guess-the-number.git
-cd guess-the-number
+git clone https://github.com/<your-username>/react-guess-the-number-game.git
+cd react-guess-the-number-game
 ```
 3. **Install dependencies**
 ```bash
